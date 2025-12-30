@@ -1,0 +1,4 @@
+https://github.com/nclick209/emis-frontend.git
+   git config user.email "nclick209@gmail.com"
+   git config user.name "nclick209"
+   git push -u origin main
